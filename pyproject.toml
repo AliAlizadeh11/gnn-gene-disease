@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gdgnn"
+version = "0.1.0"
+description = "GNN framework for gene-disease association prediction in rare syndromes"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["src"]
